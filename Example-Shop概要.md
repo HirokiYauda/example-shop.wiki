@@ -10,7 +10,9 @@ OS：Linux
 ```
 
 ## ドキュメント
-[**各種ドキュメント**](https://docs.google.com/spreadsheets/d/197WE0cqlP1UnJaYe4oWYtBJqiSCma6Hc2WTGJVPuRAU/edit?usp=sharing)
+[設計資料](https://docs.google.com/spreadsheets/d/197WE0cqlP1UnJaYe4oWYtBJqiSCma6Hc2WTGJVPuRAU/edit?usp=sharing)
 - ページ一覧
 - バリデーション設計
 - システム処理
+
+

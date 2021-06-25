@@ -8,6 +8,7 @@ OS：Linux
 開発マシン：Windows
 仮想化：Docker
 ```
+[**仮想環境構築手順**](https://github.com/HirokiYauda/example-shop/blob/develop/README.md)
 
 <br>
 
@@ -20,10 +21,4 @@ OS：Linux
 ```
 
 [**初期構築時のワイヤーフレーム**](https://docs.google.com/presentation/d/1gFCkPSi5REWVpZ_8E4m_NDoXym2pxT0N_AXNziVOKL8/edit?usp=sharing)
-
-<br>
-
-## 仮想環境
-[**構築手順**](https://github.com/HirokiYauda/example-shop/blob/develop/README.md)
-
 

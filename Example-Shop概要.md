@@ -9,10 +9,16 @@ OS：Linux
 仮想化：Docker
 ```
 
+
 ## ドキュメント
-[設計資料](https://docs.google.com/spreadsheets/d/197WE0cqlP1UnJaYe4oWYtBJqiSCma6Hc2WTGJVPuRAU/edit?usp=sharing)
-- ページ一覧
-- バリデーション設計
-- システム処理
+[**設計資料**](https://docs.google.com/spreadsheets/d/197WE0cqlP1UnJaYe4oWYtBJqiSCma6Hc2WTGJVPuRAU/edit?usp=sharing)
+```
+・ページ一覧
+・バリデーション設計
+・システム処理
+```
+
+[**初期構築時のワイヤーフレーム**](https://docs.google.com/presentation/d/1gFCkPSi5REWVpZ_8E4m_NDoXym2pxT0N_AXNziVOKL8/edit?usp=sharing)
+
 
 

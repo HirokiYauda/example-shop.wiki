@@ -1,4 +1,4 @@
-**開発環境**
+## 開発環境
 ```
 OS：Linux
 開発言語：PHP 7.4.16, JavaScript
@@ -9,5 +9,8 @@ OS：Linux
 仮想化：Docker
 ```
 
-**ドキュメント**
-- [各種ドキュメント(ページ一覧, バリデーション設計, システム処理)](https://docs.google.com/spreadsheets/d/197WE0cqlP1UnJaYe4oWYtBJqiSCma6Hc2WTGJVPuRAU/edit?usp=sharing)
+## ドキュメント
+[**各種ドキュメント**](https://docs.google.com/spreadsheets/d/197WE0cqlP1UnJaYe4oWYtBJqiSCma6Hc2WTGJVPuRAU/edit?usp=sharing)
+- ページ一覧
+- バリデーション設計
+- システム処理

@@ -1,1 +1,24 @@
-Welcome to the dev-laravel-shop wiki!
+## 開発環境
+```
+OS：Linux
+開発言語：PHP 7.4.16, JavaScript
+ミドルウェア：Nginx, MySQL 5.7, memcached
+フレームワーク：Laravel, Vue, Bootstrap
+バージョン管理：git
+開発マシン：Windows
+仮想化：Docker
+```
+
+
+## ドキュメント
+[**設計資料**](https://docs.google.com/spreadsheets/d/197WE0cqlP1UnJaYe4oWYtBJqiSCma6Hc2WTGJVPuRAU/edit?usp=sharing)
+```
+・ページ一覧
+・バリデーション設計
+・システム処理
+```
+
+[**初期構築時のワイヤーフレーム**](https://docs.google.com/presentation/d/1gFCkPSi5REWVpZ_8E4m_NDoXym2pxT0N_AXNziVOKL8/edit?usp=sharing)
+
+
+

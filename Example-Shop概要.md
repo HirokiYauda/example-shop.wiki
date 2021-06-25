@@ -21,4 +21,7 @@ OS：Linux
 [**初期構築時のワイヤーフレーム**](https://docs.google.com/presentation/d/1gFCkPSi5REWVpZ_8E4m_NDoXym2pxT0N_AXNziVOKL8/edit?usp=sharing)
 
 
+## 仮想環境
+[**構築手順**](https://github.com/HirokiYauda/example-shop/blob/develop/README.md)
+
 

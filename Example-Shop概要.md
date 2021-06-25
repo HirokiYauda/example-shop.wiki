@@ -8,8 +8,7 @@ OS：Linux
 開発マシン：Windows
 仮想化：Docker
 ```
-  
-  
+<br>
 ## ドキュメント
 [**設計資料**](https://docs.google.com/spreadsheets/d/197WE0cqlP1UnJaYe4oWYtBJqiSCma6Hc2WTGJVPuRAU/edit?usp=sharing)
 ```

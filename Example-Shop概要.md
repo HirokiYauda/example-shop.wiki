@@ -30,3 +30,5 @@ OS：Linux
 
 [**初期構築時のワイヤーフレーム**](https://docs.google.com/presentation/d/1gFCkPSi5REWVpZ_8E4m_NDoXym2pxT0N_AXNziVOKL8/edit?usp=sharing)
 
+[**カート情報のデータ保持について**](https://github.com/HirokiYauda/example-shop/wiki/%E3%82%AB%E3%83%BC%E3%83%88%E6%83%85%E5%A0%B1%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E4%BF%9D%E6%8C%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+

@@ -16,7 +16,7 @@ OS：Linux
 
 
 ## 本番環境構成
-[**本番環境を想定して使用するAWSサービス**](https://github.com/HirokiYauda/example-shop/wiki/%E6%9C%AC%E7%95%AA%E7%92%B0%E5%A2%83%E6%A7%8B%E6%88%90)
+[**本番環境で使用するAWSサービス(想定)**](https://github.com/HirokiYauda/example-shop/wiki/%E6%9C%AC%E7%95%AA%E7%92%B0%E5%A2%83%E6%A7%8B%E6%88%90)
 
 <br>
 

@@ -14,6 +14,7 @@ OS：Linux
 ```
 [**仮想環境構築手順**](https://github.com/HirokiYauda/example-shop/blob/develop/README.md)
 
+<br>
 
 ## 本番環境構成
 [**本番環境で使用するAWSサービス(想定)**](https://github.com/HirokiYauda/example-shop/wiki/%E6%9C%AC%E7%95%AA%E7%92%B0%E5%A2%83%E6%A7%8B%E6%88%90)
@@ -21,14 +22,16 @@ OS：Linux
 <br>
 
 ## ドキュメント
-[**設計資料**](https://docs.google.com/spreadsheets/d/197WE0cqlP1UnJaYe4oWYtBJqiSCma6Hc2WTGJVPuRAU/edit?usp=sharing)
+- [**設計資料**](https://docs.google.com/spreadsheets/d/197WE0cqlP1UnJaYe4oWYtBJqiSCma6Hc2WTGJVPuRAU/edit?usp=sharing)
 ```
 ・ページ一覧
 ・バリデーション設計
 ・システム処理
 ```
 
-[**初期構築時のワイヤーフレーム**](https://docs.google.com/presentation/d/1gFCkPSi5REWVpZ_8E4m_NDoXym2pxT0N_AXNziVOKL8/edit?usp=sharing)
+- [**初期構築時のワイヤーフレーム**](https://docs.google.com/presentation/d/1gFCkPSi5REWVpZ_8E4m_NDoXym2pxT0N_AXNziVOKL8/edit?usp=sharing)
 
-[**カート情報のデータ保持について**](https://github.com/HirokiYauda/example-shop/wiki/%E3%82%AB%E3%83%BC%E3%83%88%E6%83%85%E5%A0%B1%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E4%BF%9D%E6%8C%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+- [**カート情報のデータ保持について**](https://github.com/HirokiYauda/example-shop/wiki/%E3%82%AB%E3%83%BC%E3%83%88%E6%83%85%E5%A0%B1%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E4%BF%9D%E6%8C%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+
+- [**カートに関する設定値**](https://github.com/HirokiYauda/example-shop/wiki/%E8%A8%AD%E5%AE%9A%E5%80%A4)
 

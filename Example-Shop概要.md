@@ -20,8 +20,11 @@ OS：Linux
 [**本番環境で使用するAWSサービス(想定)**](https://github.com/HirokiYauda/example-shop/wiki/%E6%9C%AC%E7%95%AA%E7%92%B0%E5%A2%83%E6%A7%8B%E6%88%90)
 
 <br>
+
 ## タスクリスト
 [**タスクリスト**](https://github.com/HirokiYauda/example-shop/projects/1)
+
+<br>
 
 ## ドキュメント
 - [**設計資料**](https://docs.google.com/spreadsheets/d/197WE0cqlP1UnJaYe4oWYtBJqiSCma6Hc2WTGJVPuRAU/edit?usp=sharing)

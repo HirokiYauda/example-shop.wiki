@@ -4,7 +4,6 @@
 # お客様画面(フロント)
 ## 開発環境
 ```
-OS：Linux
 開発言語：PHP 7.4.16, JavaScript
 ミドルウェア：Nginx, MySQL 5.7, memcached
 フレームワーク：Laravel, Vue, Bootstrap

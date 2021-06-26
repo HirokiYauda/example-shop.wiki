@@ -14,6 +14,10 @@ OS：Linux
 ```
 [**仮想環境構築手順**](https://github.com/HirokiYauda/example-shop/blob/develop/README.md)
 
+
+## 本番環境構成
+[本番環境を想定して使用するAWSサービス](https://github.com/HirokiYauda/example-shop/wiki/%E6%9C%AC%E7%95%AA%E7%92%B0%E5%A2%83%E6%A7%8B%E6%88%90)
+
 <br>
 
 ## ドキュメント

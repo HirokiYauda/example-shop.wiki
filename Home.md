@@ -59,3 +59,5 @@ TOPページ -> 商品検索(絞り込み・検索機能) -> カートへ追加 
 
 - [**共通処理を行っているファイルの場所**](https://github.com/HirokiYauda/example-shop/wiki/%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E5%85%B1%E9%80%9A%E5%87%A6%E7%90%86)
 
+- [**テーブル定義書とER図**](https://github.com/HirokiYauda/example-shop/tree/develop/doc)
+

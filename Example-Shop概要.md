@@ -9,7 +9,7 @@
 商品購入の流れ(フロントサイト)
 TOPページ -> 商品検索(絞り込み・検索機能) -> カートへ追加 -> ログイン -> 購入
 ```
-[**実装機能**](https://github.com/HirokiYauda/example-shop/wiki/%E5%AE%9F%E8%A3%85%E6%A9%9F%E8%83%BD)
+[**フロント実装機能**](https://github.com/HirokiYauda/example-shop/wiki/%E5%AE%9F%E8%A3%85%E6%A9%9F%E8%83%BD)
 
 
 ```

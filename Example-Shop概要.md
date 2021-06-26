@@ -35,3 +35,5 @@ OS：Linux
 
 - [**カートに関する設定値**](https://github.com/HirokiYauda/example-shop/wiki/%E8%A8%AD%E5%AE%9A%E5%80%A4)
 
+- [**共通処理を行っているファイルの場所**](https://github.com/HirokiYauda/example-shop/wiki/%E5%85%B1%E9%80%9A%E5%87%A6%E7%90%86)
+

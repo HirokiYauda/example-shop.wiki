@@ -67,3 +67,6 @@ SESSION_DRIVER=memcached
 
 - [**テーブル定義書とER図**](https://github.com/HirokiYauda/example-shop/tree/develop/doc)
 
+- [**ダミーデータの入れ方**](https://github.com/HirokiYauda/example-shop/wiki/%E3%83%80%E3%83%9F%E3%83%BC%E3%83%87%E3%83%BC%E3%82%BF%E5%85%A5%E3%82%8C%E6%96%B9)
+
+

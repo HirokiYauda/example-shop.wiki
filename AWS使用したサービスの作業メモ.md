@@ -53,3 +53,5 @@ https://dev.classmethod.jp/articles/vpc-cidr/
 ```
 - テナンシー
 ```
+ハードウェアを占有したいときに使用
+```

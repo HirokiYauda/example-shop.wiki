@@ -40,3 +40,7 @@ https://qiita.com/rsooo/items/42f0902d42bab6ecf175
 ```
 CloudTrail, Config. GuardDuty, Security Hub, WAF
 ```
+
+<br>
+## VPC
+デフォルトVPCを

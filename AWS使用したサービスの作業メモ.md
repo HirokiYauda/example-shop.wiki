@@ -42,5 +42,14 @@ CloudTrail, Config. GuardDuty, Security Hub, WAF
 ```
 
 <br>
+
 ## VPC
-デフォルトVPCを
+- 学ぶため、今回はデフォルトVPC使用しない
+
+### VPC作成
+- IPアドレス設計レシピ
+```
+https://dev.classmethod.jp/articles/vpc-cidr/
+```
+- テナンシー
+```

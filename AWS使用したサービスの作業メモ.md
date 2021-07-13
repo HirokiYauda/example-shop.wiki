@@ -87,3 +87,6 @@ https://dev.classmethod.jp/articles/vpc-cidr/
 
 ## RDS
 - プライベートサブネットで、セキュリティグループは、EC2を踏み台として接続するように設定
+
+## ElastiCache
+- サブネットグループとセキュリティグループを作成して、設定

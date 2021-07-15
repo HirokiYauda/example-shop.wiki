@@ -95,7 +95,7 @@ https://dev.classmethod.jp/articles/vpc-cidr/
 
 <br>
 
-S3 
+## S3 
 - 商品画像用のバケット作成
 - S3用のユーザーを作成して、laravelのS3ドライバに設定。
 - S3側のアクセス制御設定

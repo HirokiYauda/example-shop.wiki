@@ -35,9 +35,10 @@ SESSION_DRIVER=memcached
 
 <br>
 
-## 本番環境構成
-[**本番環境で使用するAWSサービス(想定)**](https://github.com/HirokiYauda/example-shop/wiki/%E6%9C%AC%E7%95%AA%E7%92%B0%E5%A2%83%E6%A7%8B%E6%88%90)
+## 本番環境
+[**使用したAWSサービス**](https://github.com/HirokiYauda/example-shop/wiki/%E6%9C%AC%E7%95%AA%E7%92%B0%E5%A2%83%E6%A7%8B%E6%88%90)
 
+- AWS構成図
 ![AWS構成図](https://exampleshop-images.s3.ap-northeast-1.amazonaws.com/exampleshop.drawio.svg)
 
 <br>

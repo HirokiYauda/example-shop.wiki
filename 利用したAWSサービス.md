@@ -12,8 +12,3 @@
 |  請求情報通知  |  Billing  |
 |  使用状況確認  |  AWS Cost Explorer  |
 |  推奨設定確認  |  Trusted Advisor  |
-
-
-```
-実際に公開するときは、費用面から別の方法で公開する予定
-```

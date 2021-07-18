@@ -2,7 +2,7 @@
 | ---- | ---- |
 |  Webサーバー  |  Amazon EC2  |
 |  Cacheサーバー  |  Amazon ElastiCache  |
-|  DBサーバー  |  Amazon RDS <br>(エンジンは、Amazon Aurora)  |
+|  DBサーバー  |  Amazon RDS  |
 |  商品画像格納用  |  Amazon S3  |
 |  コンテンツのキャッシュ  |  Amazon CloudFront  |
 |  負荷対策  |  Elastic Load Balancing  |

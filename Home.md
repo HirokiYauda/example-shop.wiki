@@ -56,6 +56,15 @@ TOPページ -> 商品検索(絞り込み・検索機能) -> カートへ追加 
 
 <br>
 
+### データ設定  
+|  項目  |  数量  |
+| ---- | ---- |
+|  注文データ  |  10万件  |
+|  ユーザーデータ  |  5万件  |
+|  商品データ  |  20万件  |
+
+<br>
+
 ### AWS構成図<br>
 ![AWS構成図](https://exampleshop-images.s3.ap-northeast-1.amazonaws.com/exampleshop.drawio.svg)
 

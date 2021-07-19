@@ -81,7 +81,7 @@ https://dev.classmethod.jp/articles/vpc-cidr/
 <br>
 
 ## EC2
-- 作成したVPCを使用して、EC2作成
+- 作成したVPCを使用。アベイラビリティーゾーンを別に設定して、パブリックサブネットに配置したEC2を2台作成
 
 <br>
 

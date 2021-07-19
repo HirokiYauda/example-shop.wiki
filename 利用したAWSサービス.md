@@ -1,5 +1,6 @@
 |  用途  |  サービス名  |
 | ---- | ---- |
+|  リソース  |  VPC  |
 |  Webサーバー  |  Amazon EC2  |
 |  Cacheサーバー  |  Amazon ElastiCache  |
 |  DBサーバー  |  Amazon RDS  |

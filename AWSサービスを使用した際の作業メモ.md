@@ -93,7 +93,7 @@ https://dev.classmethod.jp/articles/vpc-cidr/
 <br>
 
 ## CloudFront
-- CloudFrontをELBの前に置くようにして、設置
+- CloudFrontをELBの前に置くようにして、設置(リージョンは、バージニア北部 限定)
 - ALBと通信させるため、カスタムヘッダを設定
 
 

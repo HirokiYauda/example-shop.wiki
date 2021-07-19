@@ -88,7 +88,20 @@ https://dev.classmethod.jp/articles/vpc-cidr/
 ## ELB
 - EC2を2台設置後、ALBとターゲットグループを作成して、設定
 - ALBへのアクセスは、CloudFront経由の通信に限定するため、ALBでカスタムヘッダが含まれていない通信はブロックするように設定
-- インターネットからCloudFront、CloudFrontからELBをそれぞれSSLで通信させるため、それぞれの証明書を発行
+
+
+<br>
+
+## CloudFront
+- CloudFrontをELBの前に置くようにして、設置
+- ALBと通信させるため、カスタムヘッダを設定
+
+
+<br>
+
+## Certificate Manager
+- CloudFrontからELB間でSSL通信させるため、証明書を発行
+- インターネットからCloudFront間でSSL通信させるため、証明書を発行
 
 <br>
 

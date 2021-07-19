@@ -62,8 +62,7 @@ TOPページ -> 商品検索(絞り込み・検索機能) -> カートへ追加 
 
 <br>
 
-### AWS構成図<br>
-![AWS構成図](https://exampleshop-images.s3.ap-northeast-1.amazonaws.com/exampleshop.drawio.svg)
+
 
 <br>
 

@@ -13,3 +13,4 @@
 |  請求情報通知  |  Billing  |
 |  使用状況確認  |  AWS Cost Explorer  |
 |  推奨設定確認  |  Trusted Advisor  |
+|  メール  |  Amazon Simple Email Service  |

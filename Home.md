@@ -18,7 +18,7 @@ TOPページ -> 商品検索(絞り込み・検索機能) -> カートへ追加 
 # フロントサイト
 ## 開発環境
 ```
-開発言語：PHP 7.4.16, JavaScript
+開発言語：PHP 7.4, JavaScript
 ミドルウェア：Nginx, MySQL 5.7, memcached
 フレームワーク：Laravel, Vue, Bootstrap
 バージョン管理：git
@@ -33,7 +33,7 @@ TOPページ -> 商品検索(絞り込み・検索機能) -> カートへ追加 
 
 ## 本番環境
 ```
-開発言語：PHP 7.4.21, JavaScript
+開発言語：PHP 7.4, JavaScript
 ミドルウェア：Nginx, MySQL 5.7, memcached
 フレームワーク：Laravel, Vue, Bootstrap
 バージョン管理：git

@@ -1,4 +1,3 @@
-EC2ミドルウェア構築手順(簡略)
 - nginx, mysqlコマンド, memcacedなどに必要なミドルウェアの追加
 - nginx.conf 設定
 - git installして、git clone

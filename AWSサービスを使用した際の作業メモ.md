@@ -102,6 +102,7 @@ https://dev.classmethod.jp/articles/vpc-cidr/
 ## Certificate Manager
 - CloudFrontからELB間でSSL通信させるため、証明書を発行
 - インターネットからCloudFront間でSSL通信させるため、証明書を発行
+- httpsを使用する際は、laravel側の設定も変更
 
 <br>
 

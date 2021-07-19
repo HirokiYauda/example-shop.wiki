@@ -44,7 +44,7 @@ CloudTrail, Config. GuardDuty, Security Hub, WAF
 <br>
 
 ## VPC
-- 学ぶため、今回はデフォルトVPC使用しない
+- デフォルトVPCは使用しない
 
 ### VPC作成
 - IPアドレス設計レシピ

@@ -38,16 +38,12 @@ TOPページ -> 商品検索(絞り込み・検索機能) -> カートへ追加 
 [**AWSサービスを使用した際の作業メモ**](https://github.com/HirokiYauda/example-shop/wiki/AWS%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%9F%E9%9A%9B%E3%81%AE%E4%BD%9C%E6%A5%AD%E3%83%A1%E3%83%A2)  
 [**カート情報のデータ保持について**](https://github.com/HirokiYauda/example-shop/wiki/%E3%82%AB%E3%83%BC%E3%83%88%E6%83%85%E5%A0%B1%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E4%BF%9D%E6%8C%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
-<br>
-
 ```
 開発言語：PHP 7.4, JavaScript
 ミドルウェア：Nginx, MySQL 5.7, memcached
 フレームワーク：Laravel 6.2, Vue, Bootstrap
 バージョン管理：git
 ```
-
-<br>
 
 ### カート設定  
 |  項目  |  数量  |

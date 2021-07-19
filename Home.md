@@ -32,7 +32,7 @@ TOPページ -> 商品検索(絞り込み・検索機能) -> カートへ追加 
 <br>
 
 ## 本番環境
-[**Example Shop の URL**](https://easyexampleshop.tk/)  
+[**Example ShopのURL**](https://easyexampleshop.tk/)  
 
 <br>
 

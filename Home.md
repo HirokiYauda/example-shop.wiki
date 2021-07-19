@@ -39,7 +39,8 @@ TOPページ -> 商品検索(絞り込み・検索機能) -> カートへ追加 
 バージョン管理：git
 ```
 [**利用したAWSサービス**](https://github.com/HirokiYauda/example-shop/wiki/%E5%88%A9%E7%94%A8%E3%81%97%E3%81%9FAWS%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9) 
-[**EC2ミドルウェア構築手順(簡略)**](https://github.com/HirokiYauda/example-shop/wiki/EC2%E3%83%9F%E3%83%89%E3%83%AB%E3%82%A6%E3%82%A7%E3%82%A2%E6%A7%8B%E7%AF%89%E6%89%8B%E9%A0%86(%E7%B0%A1%E7%95%A5))  
+[**EC2ミドルウェア構築手順(簡略)**](https://github.com/HirokiYauda/example-shop/wiki/EC2%E3%83%9F%E3%83%89%E3%83%AB%E3%82%A6%E3%82%A7%E3%82%A2%E6%A7%8B%E7%AF%89%E6%89%8B%E9%A0%86(%E7%B0%A1%E7%95%A5)) 
+
 [**データベース移行方法**](https://github.com/HirokiYauda/example-shop/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E7%A7%BB%E8%A1%8C%E6%96%B9%E6%B3%95)  
 
 ### AWS構成図<br>

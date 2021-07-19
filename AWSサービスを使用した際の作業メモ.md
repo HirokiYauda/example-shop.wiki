@@ -114,6 +114,7 @@ https://dev.classmethod.jp/articles/vpc-cidr/
 
 ## ElastiCache
 - サブネットグループとセキュリティグループを作成して、設定
+- 今回は、memecashedを使用したが、使わない場合は、sticky sessionで、2台のwebサーバ間のセッションを共有する
 
 <br>
 

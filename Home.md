@@ -27,9 +27,7 @@ TOPページ -> 商品検索(絞り込み・検索機能) -> カートへ追加 
 ```
 [**仮想環境構築手順**](https://github.com/HirokiYauda/example-shop/blob/develop/README.md)  
 [**自動テスト実行方法**](https://github.com/HirokiYauda/example-shop/blob/develop/README.md#%E3%83%86%E3%82%B9%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)  
-[**検証で使いそうなコマンド**](https://github.com/HirokiYauda/example-shop/wiki/%E6%A4%9C%E8%A8%BC%E3%81%A7%E4%BD%BF%E3%81%84%E3%81%9D%E3%81%86%E3%81%AA%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)  
-[**カート情報のデータ保持について**](https://github.com/HirokiYauda/example-shop/wiki/%E3%82%AB%E3%83%BC%E3%83%88%E6%83%85%E5%A0%B1%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E4%BF%9D%E6%8C%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
-
+[**検証で使いそうなコマンド**](https://github.com/HirokiYauda/example-shop/wiki/%E6%A4%9C%E8%A8%BC%E3%81%A7%E4%BD%BF%E3%81%84%E3%81%9D%E3%81%86%E3%81%AA%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)
 
 <br>
 
@@ -37,7 +35,8 @@ TOPページ -> 商品検索(絞り込み・検索機能) -> カートへ追加 
 [**利用したAWSサービス**](https://github.com/HirokiYauda/example-shop/wiki/%E5%88%A9%E7%94%A8%E3%81%97%E3%81%9FAWS%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9)  
 [**EC2ミドルウェア構築手順(簡略)**](https://github.com/HirokiYauda/example-shop/wiki/EC2%E3%83%9F%E3%83%89%E3%83%AB%E3%82%A6%E3%82%A7%E3%82%A2%E6%A7%8B%E7%AF%89%E6%89%8B%E9%A0%86(%E7%B0%A1%E7%95%A5))  
 [**データベース移行方法**](https://github.com/HirokiYauda/example-shop/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E7%A7%BB%E8%A1%8C%E6%96%B9%E6%B3%95)  
-[**AWSサービスを使用した際の作業メモ**](https://github.com/HirokiYauda/example-shop/wiki/AWS%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%9F%E9%9A%9B%E3%81%AE%E4%BD%9C%E6%A5%AD%E3%83%A1%E3%83%A2) 
+[**AWSサービスを使用した際の作業メモ**](https://github.com/HirokiYauda/example-shop/wiki/AWS%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%9F%E9%9A%9B%E3%81%AE%E4%BD%9C%E6%A5%AD%E3%83%A1%E3%83%A2)  
+[**カート情報のデータ保持について**](https://github.com/HirokiYauda/example-shop/wiki/%E3%82%AB%E3%83%BC%E3%83%88%E6%83%85%E5%A0%B1%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E4%BF%9D%E6%8C%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 <br>
 

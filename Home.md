@@ -20,7 +20,7 @@ TOPページ -> 商品検索(絞り込み・検索機能) -> カートへ追加 
 ```
 開発言語：PHP 7.4, JavaScript
 ミドルウェア：Nginx, MySQL 5.7, memcached
-フレームワーク：Laravel, Vue, Bootstrap
+フレームワーク：Laravel 6.2, Vue, Bootstrap
 バージョン管理：git
 開発マシン：Windows
 仮想化：Docker
@@ -35,7 +35,7 @@ TOPページ -> 商品検索(絞り込み・検索機能) -> カートへ追加 
 ```
 開発言語：PHP 7.4, JavaScript
 ミドルウェア：Nginx, MySQL 5.7, memcached
-フレームワーク：Laravel, Vue, Bootstrap
+フレームワーク：Laravel 6.2, Vue, Bootstrap
 バージョン管理：git
 ```
 [**利用したAWSサービス**](https://github.com/HirokiYauda/example-shop/wiki/%E5%88%A9%E7%94%A8%E3%81%97%E3%81%9FAWS%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9)  

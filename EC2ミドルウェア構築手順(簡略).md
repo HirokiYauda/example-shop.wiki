@@ -1,0 +1,9 @@
+- nginx, mysqlコマンド, memcacedなどに必要なミドルウェアの追加
+- nginx.conf 設定
+- git installして、git clone
+- prod用のenvを配置
+- composer install --no-dev --optimize-autoloader
+- php artisan migrate
+- [**データベース移行方法**](https://github.com/HirokiYauda/example-shop/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E7%A7%BB%E8%A1%8C%E6%96%B9%E6%B3%95) を参照して、DB移行
+- npm install
+- npm run production

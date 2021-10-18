@@ -1,0 +1,8 @@
+- EC2 インスタンス停止
+- RDS　削除
+- route53 削除
+- EBS　削除
+- ELB　削除
+- SES　削除
+- Elastic Cache 削除
+- cloudfront 無効
